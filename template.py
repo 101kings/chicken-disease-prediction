@@ -18,7 +18,8 @@ list_of_files = [".github/workflows/.gitkeep",
                     "params.yaml",
                     "requirements.txt",
                     "setup.py",
-                    "research/trails.py",]
+                    "research/trails.py",
+                    "templates/index.html"]
 
 for filepath in list_of_files:
     filepath = Path(filepath)
